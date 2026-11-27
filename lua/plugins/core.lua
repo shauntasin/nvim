@@ -2,7 +2,7 @@ return {
 	{
 		"LazyVim/LazyVim",
 		opts = {
-			colorscheme = "pokemon-emerald",
+			colorscheme = "pokemon-firered",
 		},
 	},
 	{
@@ -39,6 +39,7 @@ return {
 	{ "sainnhe/everforest", lazy = true },
 	{ "alexesba/matrix-pro.nvim", lazy = true, name = "matrix-pro" },
 	{ dir = "~/.config/nvim/local-plugins/pokemon-emerald.nvim", name = "pokemon-emerald", lazy = true },
+	{ dir = "~/.config/nvim/local-plugins/pokemon-firered.nvim", name = "pokemon-firered", lazy = true },
 	{
 		"navarasu/onedark.nvim",
 		lazy = true,

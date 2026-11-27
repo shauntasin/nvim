@@ -61,6 +61,22 @@ local themes = {
 			require("lazy").load({ plugins = { "pokemon-emerald" } })
 		end,
 	},
+	{
+		name = "pokemon-firered",
+		background = "dark",
+		before = function()
+			require("lazy").load({ plugins = { "pokemon-firered" } })
+			vim.o.background = "dark"
+		end,
+	},
+	{
+		name = "pokemon-firered-day",
+		background = "light",
+		before = function()
+			require("lazy").load({ plugins = { "pokemon-firered" } })
+			vim.o.background = "light"
+		end,
+	},
 }
 
 local function theme_name(theme)
